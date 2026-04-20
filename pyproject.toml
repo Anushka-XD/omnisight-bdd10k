@@ -25,7 +25,7 @@ dependencies = [
   "torch>=2.2",
   "torchvision>=0.17",
   "ultralytics>=8.2",
-  "onnx>=1.16",
+  "onnx>=1.21.0",
   "onnxruntime>=1.18",
   "tqdm>=4.66",
 ]
